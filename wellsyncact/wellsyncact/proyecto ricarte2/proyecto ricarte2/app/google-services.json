@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "254476410570",
+    "project_id": "wellsync-7f802",
+    "storage_bucket": "wellsync-7f802.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:254476410570:android:54fe648672de09136b9e33",
+        "android_client_info": {
+          "package_name": "com.example.proyectoricarte"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd1HtSbvk1SuhDHSFobdRw-cK3Gil6044"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
